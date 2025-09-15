@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        /* .body{
+            height: 100px;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .box
+        {
+            margin: 20px;
+            width:100px;
+            height: 100px;
+            background-color: teal;
+            color: white;
+            font-size: 16px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+             border-radius: 20px; 
+        }
+        .rotate{
+            transform:skewY(20deg);
+        }
+         .rotate{
+            transform:rotate(45deg);} 
+       .scale{
+            transform:scale(1.5,1.5);}
+      .translate{
+            transform:translate(900px, 200px);}
+        .skew{
+        
+        transform:skew(10deg, 3deg);}  */
+        body
+       {
+
+            display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #222;
+    }
+    .card
+    {
+        width: 200px;
+        height: 200px;
+        background-color: blueviolet;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        border-radius: 15px;
+        box-shadow: 3px 20px 50px rgba(207, 230, 11, 0.5);
+        transition: transform 0.5s ease,background 0.5s ease;
+    }
+    .card:hover{
+        background-color: greenyellow;
+        transform:scale(1.1) rotate(10deg);
+        box-shadow: 3px 20px 50px rgba(11, 230, 207, 0.5);
+        font-size: 90px;
+    }
+        
+        </style>
+</head>
+<body>
+    <!-- <div class="box rotate">rotate</div><br><br>
+        <div class="box scale">scale</div><br><br>
+            <div class="box translate">translate</div>
+                <div class="box skew">skew</div> -->
+
+                <div class="card">Hover</div>
+
+
+</body>
+</html>
